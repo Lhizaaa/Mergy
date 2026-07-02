@@ -1,0 +1,17 @@
+{
+  "name": "mergy",
+  "version": "1.0.0",
+  "description": "Mergy - a polished Suika-style merge puzzle game built with Phaser 3 + Matter.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}
